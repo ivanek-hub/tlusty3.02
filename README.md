@@ -1,1 +1,1 @@
-The repository contains
+The repository contains newly upgraded stellar atmosphere program TLUSTY. It is now transported to FORTRAN 95. This version is called 3.02, to distinguish from [reviously used cinntious numbering, ended with Tlusty 212. This s a beta version; the programs is still under development and testing. More will be coming soon.
